@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Calculadora de Área</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: rgb(115, 115, 214);
+      text-align: center;
+      padding-top: 50px;
+    }
+    input, button {
+      padding: 10px;
+      font-size: 16px;
+      margin: 5px;
+    }
+    #resultado {
+      margin-top: 20px;
+      font-size: 20px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Calculadora de Área do Retângulo</h1>
+  <input type="number" id="largura" placeholder="Largura">
+  <input type="number" id="altura" placeholder="Altura">
+  <button onclick="calcularArea()">Calcular</button>
+
+  <div id="resultado"></div>
+
+  <script>
+    function calcularArea() {
+      const largura = parseFloat(document.getElementById('largura').value);
+      const altura = parseFloat(document.getElementById('altura').value);
+      const area = largura * altura;
+      document.getElementById('resultado').textContent = `A área do retângulo é: ${area}`;
+    }
+  </script>
+
+</body>
+</html>
